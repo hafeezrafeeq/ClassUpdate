@@ -1,0 +1,5 @@
+dist/
+site.tar.gz
+.local/
+*.sqlite*
+__pycache__/
