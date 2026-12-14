@@ -1,0 +1,1 @@
+CREATE TABLE attachments (space TEXT NOT NULL,school TEXT NOT NULL,id TEXT NOT NULL,student TEXT NOT NULL,task TEXT NOT NULL,mime TEXT NOT NULL,scan TEXT NOT NULL,body TEXT NOT NULL,created INTEGER NOT NULL,PRIMARY KEY(space,school,id),FOREIGN KEY(space,school) REFERENCES schools(space,school));
