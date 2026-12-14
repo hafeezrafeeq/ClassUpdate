@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node vercel-build.mjs",
+  "outputDirectory": "dist/public",
+  "rewrites": [
+    { "source": "/demo", "destination": "/demo.html" },
+    { "source": "/catalog", "destination": "/catalog.json" }
+  ],
+  "redirects": [
+    { "source": "/signin", "destination": "https://classupdate-workspace.hafeez-rafee-5066.chatgpt.site/signin", "permanent": false },
+    { "source": "/account", "destination": "https://classupdate-workspace.hafeez-rafee-5066.chatgpt.site/account", "permanent": false },
+    { "source": "/workspace", "destination": "https://classupdate-workspace.hafeez-rafee-5066.chatgpt.site/workspace", "permanent": false },
+    { "source": "/checkout", "destination": "https://classupdate-workspace.hafeez-rafee-5066.chatgpt.site/checkout", "permanent": false }
+  ],
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'" },
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "Referrer-Policy", "value": "no-referrer" },
+      { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+    ] }
+  ]
+}
